@@ -7,7 +7,7 @@ Two kinds of false statement end up in a draft:
 1. **False statements to be double checked against sources.** 
 2. **Filler text put in by LLMs for no good reason other than to fill a slot.** 
 
-**A skill.** `SKILL.md` holds instructions for an AI coding assistant — Claude Code and tools like it. The assistant loads them when you ask it to revise, check or tighten a piece of writing. You never run this yourself. You ask for a revision and the assistant picks the skill up. It then works the way described here, instead of giving your draft an ordinary read. 
+**A skill.** `SKILL.md` holds instructions for an AI coding assistant. The assistant loads them when you ask it to revise, check or tighten a piece of writing. You never run this yourself. You ask for a revision and the assistant picks the skill up. It then works the way described here, instead of giving your draft an ordinary read. 
 
 **The LMM reads the skill and calls the scanner.**
 
