@@ -13,7 +13,7 @@ Two kinds of false statement end up in a draft:
 
 **A scanner.** `scan.py` is one Python file that imports nothing outside the standard library. It reads a Markdown file and prints the places worth looking at, with the question to ask at each. It needs Python 3.12 or newer.
 
-**The LMM reads the scanner output and makes revisions, does aditional fact checking, and cleans up LLM-style prose.**
+**The LMM reads the scanner output and makes revisions, does additional fact checking, and cleans up LLM-style prose.**
 
 ## Where each part lives
 
