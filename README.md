@@ -1,6 +1,6 @@
 # Revision Pass Skill for LLMs
 
-**This is a revision tool invoked that finds gaps in writing and asks, one at a time, whether anything true went into them.** It was built especially for drafts written with an AI assistant. 
+**This is a revision tool that finds gaps in writing and asks, one at a time, whether anything true went into them.** It was built especially for drafts written with an AI assistant. 
 
 Two kinds of false statement end up in a draft:
 
